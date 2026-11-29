@@ -63,7 +63,7 @@ def season_table(name="milp_H3"):
     title = ("# Our model (plans 3 GWs ahead): what it did each GW\n\nOne row per gameweek. Expected = expected points of the "
              "starting XI with the captain counted twice. Points = real points after automatic "
              "substitutions and hit penalties.\n\n")
-    (RES / f"season_{name}.md").write_text(title + "\n".join(lines) + "\n")
+    (RES / f"season_{name}.md").write_text(title + "\n".join(lines) + "\n", encoding="utf-8")
     print(f"  saved {RES / f'season_{name}.md'}")
 
 
