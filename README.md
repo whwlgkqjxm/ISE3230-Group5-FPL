@@ -565,14 +565,33 @@ Limitations:
 ## 6. Club Constraint Dual Interpretation
 
 Note: Constraints interpreted by model selection
-- Manchester and Arsenal most affected by 3 player club limit. With Chelsea, Crystal Palace, and Liverpool also affected.
-- Manchester, Arsenal, Liverpool, Manchester City, and Western Ham contributed the most to weekly points earned.
+- Manchester City and Arsenal most affected by 3 player club limit. With Chelsea, Crystal Palace, and Liverpool also affected.
+- Manchester United , Arsenal, Liverpool, Manchester City, and Western Ham contributed the most to weekly points earned.
 - Sunderland, Spurs, and Wolves had no contribution
 
 <p align="center">
   <img src="results/figures/bar1.png" width="48%" alt="First Graph" />
   <img src="results/figures/bar2.png" width="48%" alt="Second Graph" />
 </p>
+
+- Most clubs did not contribute any players
+- High number of starting players often correlated to high shadow value as shown by Arsenal, Manchester City and Liverpool
+
+<p align="center">
+  <img src="results/figures/density1.png" width="48%" alt="First Graph" />
+  <img src="results/figures/density2.png" width="48%" alt="Second Graph" />
+</p>
+
+- Limit frequency correlates frequently with high shadow price
+- Average expected squad points correlates to squad points contributed
+- Average expected starting 11 points correlates with starting 11 points contributed
+
+![Parallel Plot](results/figures/parallel_club_avg.png)
+
+Further Study:
+- Individual club analysis
+- Run through a clustering algorithm
+- Compare these values with real life league club performance.
 
 ## How to run
 
