@@ -562,7 +562,17 @@ Limitations:
   be optimistic.
 - **One season only**, so differences of a few dozen points may partly be noise.
 
----
+## 6. Club Constraint Dual Interpretation
+
+Note: Constraints interpreted by model selection
+- Manchester and Arsenal most affected by 3 player club limit. With Chelsea, Crystal Palace, and Liverpool also affected.
+- Manchester, Arsenal, Liverpool, Manchester City, and Western Ham contributed the most to weekly points earned.
+- Sunderland, Spurs, and Wolves had no contribution
+
+<p align="center">
+  <img src="results/figures/bar1.png" width="48%" alt="First Graph" />
+  <img src="results/figures/bar2.png" width="48%" alt="Second Graph" />
+</p>
 
 ## How to run
 
